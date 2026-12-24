@@ -12,7 +12,7 @@
 
 🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**](YOUR_HARDWARE_STAGES_URL)
 
-🎥 [**Click to View 40 FPS Real-Time Video Processing Demonstration**](YOUR_40_FPS_VIDEO_URL)
+🎥 [**Click to View 40 FPS Real-Time Video Processing Demonstration using NVIDIA jetson orin nano **](YOUR_40_FPS_VIDEO_URL)
 
 ## Problem Statement
 
