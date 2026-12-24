@@ -6,6 +6,7 @@
 Project Resources
 
 ▶ [**Click here to view Development Demos & Testing**]()
+
 ![ Click here to view Autonomous Mobile Sentinel – Physical Hardware Layout](docs/images/hardware-layout.png)
 
 ## Problem Statement
