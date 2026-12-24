@@ -14,7 +14,7 @@ Conventional fixed surveillance cameras provide visibility only within their ins
 
 There is a need for a mobile, intelligent safety-monitoring platform capable of moving through designated industrial sectors, observing changing conditions, identifying potential hazards and delivering timely alerts.
 
-**The Autonomous Mobile Sentinel is being developed to address this need through mobile robotic patrol, edge-AI-based perception, sensor integration and proactive industrial safety intelligence.**
+<strong>The Autonomous Mobile Sentinel is being developed to address this need through mobile robotic patrol, <span style="color:#268BFF;">edge-AI-based perception, sensor integration and proactive industrial safety intelligence.</span></strong>
 
 ## Overview
 
