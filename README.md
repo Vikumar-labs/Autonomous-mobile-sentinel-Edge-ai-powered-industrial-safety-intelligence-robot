@@ -10,7 +10,7 @@
 
 **Hardware Layout and Component Identification**
 
-![Autonomous Mobile Sentinel – Physical Hardware Layout](docs/images/hardware-layout.png)
+![ Click here to view Autonomous Mobile Sentinel – Physical Hardware Layout](docs/images/hardware-layout.png)
 
 ## Problem Statement
 
