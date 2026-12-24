@@ -3,13 +3,9 @@
 ### AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform
 
 **Project Status:** Under Active Development
+Project Resources
 
 ▶ [**Click here to view Development Demos & Testing**]()
-
-## Physical Hardware Configuration
-
-**Hardware Layout and Component Identification**
-
 ![ Click here to view Autonomous Mobile Sentinel – Physical Hardware Layout](docs/images/hardware-layout.png)
 
 ## Problem Statement
