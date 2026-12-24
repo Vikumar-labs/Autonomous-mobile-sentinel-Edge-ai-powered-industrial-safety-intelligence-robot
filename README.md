@@ -6,6 +6,12 @@
 
 ▶ [**Click here to view Development Demos & Testing**]()
 
+## Physical Hardware Configuration
+
+**Hardware Layout and Component Identification**
+
+![Autonomous Mobile Sentinel – Physical Hardware Layout](docs/images/hardware-layout.png)
+
 ## Problem Statement
 
 Industrial environments such as manufacturing plants, warehouses and heavy-equipment facilities involve continuous machinery operation, restricted work zones and dynamic human activity. These conditions create safety risks that require continuous monitoring and timely intervention.
@@ -53,13 +59,8 @@ The platform is designed around two primary computing units:
 
 *Environmental sensors and Jetson/camera mounting are planned hardware integrations, not completed installations.*
 
-## Physical Hardware Configuration
 
-The prototype uses a four-wheel mobile chassis with a modular electronics arrangement.
 
-**Hardware Layout and Component Identification**
-
-![Autonomous Mobile Sentinel – Physical Hardware Layout](docs/images/hardware-layout.png)
 
 *Multi-view representation of the current prototype, including top, side and front views. Components marked as installation pending are planned additions.*
 
