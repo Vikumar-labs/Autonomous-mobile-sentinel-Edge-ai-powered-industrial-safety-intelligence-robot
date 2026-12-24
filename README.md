@@ -34,13 +34,19 @@ The platform uses edge computing to process perception and safety-related inform
 
 ## Project Objectives
 
-- Develop a mobile robotic platform for industrial-sector patrol.
-- Implement vision-based human and safety-condition monitoring.
-- Detect potential hazards and restricted-zone violations.
-- Integrate environmental and motion sensors for additional monitoring.
-- Provide audio-based voice announcements during safety alerts.
-- Develop edge-based perception and decision-making.
-- Explore temporal safety-event analysis for proactive risk identification.
+Develop a mobile robotic platform for autonomous patrol across predefined industrial sectors.
+
+Implement vision-based human detection and safety-condition monitoring.
+
+Identify potential hazards, unsafe proximity to machinery and restricted-zone violations.
+
+Integrate environmental and motion sensors for multi-parameter industrial monitoring.
+
+Provide audio-based voice announcements for safety alerts and hazard notifications.
+
+Develop edge-AI-based perception and decision-making using the NVIDIA Jetson Orin Nano.
+
+Implement LSTM-based temporal pattern analysis to study sequences of safety events, identify recurring risk patterns and support proactive hazard prediction.
 
 ## System Architecture
 
