@@ -8,7 +8,7 @@ Project Resources
 
 ▶ [**Click here to view Development Demos & Testing**]()
 
-![ Click here to view Autonomous Mobile Sentinel – Physical Hardware Layout](docs/images/hardware-layout.png)
+![**Click here to view Autonomous Mobile Sentinel – Physical Hardware Layout**](docs/images/hardware-layout.png)
 
 🎥 [**Click to View 40 FPS Real-Time Video Processing Demonstration**](YOUR_40_FPS_VIDEO_URL)
 
