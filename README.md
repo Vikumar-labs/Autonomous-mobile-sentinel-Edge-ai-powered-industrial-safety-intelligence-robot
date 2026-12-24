@@ -50,18 +50,23 @@ Implement LSTM-based temporal pattern analysis to study sequences of safety even
 
 ## System Architecture
 
-The platform is designed around two primary computing units:
+The platform is designed around two primary computing units, with UART providing communication between the high-level processing unit and the low-level controller.
 
-| Subsystem | Hardware | Responsibility |
+| Subsystem | Hardware / Interface | Responsibility |
 |---|---|---|
 | Edge AI and high-level processing | NVIDIA Jetson Orin Nano (8GB) | Vision processing, perception and higher-level intelligence |
 | Low-level control | ESP32 | Motor control, sensor interfacing and hardware communication |
+| Inter-processor communication | UART Serial Communication | Exchange of motion commands and control data between Jetson Orin Nano and ESP32 |
 | Locomotion | DC gear motors and BTS7960 drivers | Four-wheel skid-steer movement |
 | Perception | Camera system | Visual monitoring and computer vision |
 | Proximity sensing | HC-SR04 ultrasonic sensors | Obstacle-distance measurement |
 | Motion sensing | MPU6050 | Accelerometer and gyroscope measurements |
 | Audio alerts | MAX98357A and speaker | Audio output and voice announcements |
 | Environmental monitoring | Sharp GP2Y1010AU0F and DS18B20 | Planned dust and temperature monitoring |
+
+### Inter-Processor Communication
+
+The NVIDIA Jetson Orin Nano communicates with the ESP32 through a **UART serial interface**. The Jetson handles high-level processing and sends motion commands to the ESP32, while the ESP32 manages low-level motor control and hardware interfacing.
 
 *Environmental sensors and Jetson/camera mounting are planned hardware integrations, not completed installations.*
 
