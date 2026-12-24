@@ -1,4 +1,4 @@
-# Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot# Autonomous Mobile Sentinel
+# Autonomous-mobile-sentinel
 
 ### AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform 
 **Project Status:** Under Active Development
