@@ -1,0 +1,116 @@
+# Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot# Autonomous Mobile Sentinel
+
+### AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform
+
+**Project Status:** Under Active Development
+
+▶ [**Click here to view Development Demos & Testing**]()
+
+## Problem Statement
+
+Industrial environments such as manufacturing plants, warehouses and heavy-equipment facilities involve continuous machinery operation, restricted work zones and dynamic human activity. These conditions create safety risks that require continuous monitoring and timely intervention.
+
+Conventional fixed surveillance cameras provide visibility only within their installed fields of view, while manual safety supervision can make it difficult to maintain consistent coverage across large or changing industrial areas. Potential hazards, unsafe proximity to machinery and restricted-zone violations may therefore go unnoticed until they require immediate attention.
+
+There is a need for a mobile, intelligent safety-monitoring platform capable of moving through designated industrial sectors, observing changing conditions, identifying potential hazards and delivering timely alerts.
+
+**The Autonomous Mobile Sentinel is being developed to address this need through mobile robotic patrol, edge-AI-based perception, sensor integration and proactive industrial safety intelligence.**
+
+## Overview
+
+The **Autonomous Mobile Sentinel** is an AI-powered mobile robotic platform being developed for industrial surveillance, hazardous-area monitoring and proactive safety assistance.
+
+The robot is designed to patrol predefined industrial sectors, monitor environmental and operational conditions, identify potential safety risks and provide timely alerts.
+
+It follows a sector-based monitoring approach, focusing on hazardous conditions and zone violations rather than continuous individual tracking.
+
+The platform uses edge computing to process perception and safety-related information locally, with the objective of supporting responsive operation in industrial environments.
+
+## Project Objectives
+
+- Develop a mobile robotic platform for industrial-sector patrol.
+- Implement vision-based human and safety-condition monitoring.
+- Detect potential hazards and restricted-zone violations.
+- Integrate environmental and motion sensors for additional monitoring.
+- Provide audio-based voice announcements during safety alerts.
+- Develop edge-based perception and decision-making.
+- Explore temporal safety-event analysis for proactive risk identification.
+
+## System Architecture
+
+The platform is designed around two primary computing units:
+
+| Subsystem | Hardware | Responsibility |
+|---|---|---|
+| Edge AI and high-level processing | NVIDIA Jetson Orin Nano (8GB) | Vision processing, perception and higher-level intelligence |
+| Low-level control | ESP32 | Motor control, sensor interfacing and hardware communication |
+| Locomotion | DC gear motors and BTS7960 drivers | Four-wheel skid-steer movement |
+| Perception | Camera system | Visual monitoring and computer vision |
+| Proximity sensing | HC-SR04 ultrasonic sensors | Obstacle-distance measurement |
+| Motion sensing | MPU6050 | Accelerometer and gyroscope measurements |
+| Audio alerts | MAX98357A and speaker | Audio output and voice announcements |
+| Environmental monitoring | Sharp GP2Y1010AU0F and DS18B20 | Planned dust and temperature monitoring |
+
+*Environmental sensors and Jetson/camera mounting are planned hardware integrations, not completed installations.*
+
+## Physical Hardware Configuration
+
+The prototype uses a four-wheel mobile chassis with a modular electronics arrangement.
+
+**Hardware Layout and Component Identification**
+
+![Autonomous Mobile Sentinel – Physical Hardware Layout](docs/images/hardware-layout.png)
+
+*Multi-view representation of the current prototype, including top, side and front views. Components marked as installation pending are planned additions.*
+
+## Development Progress
+
+| Development area | Current status |
+|---|---|
+| Four-wheel robot hardware | Prototype assembled |
+| Motor control | Implemented and tested |
+| Closed-loop locomotion | Completed milestone |
+| Jetson–ESP32 integration | Further development and validation |
+| Camera and edge-AI integration | Development stage |
+| Obstacle detection | Planned integration and validation |
+| Environmental monitoring | Sensor installation pending |
+| Autonomous sector patrol | Planned development |
+| Safety-event intelligence | Planned development |
+| Voice alert system | Hardware identified; integration to be documented |
+
+*Development statuses will be updated as implementation and testing progress.*
+
+## Technology Stack
+
+**Hardware**
+- NVIDIA Jetson Orin Nano 8GB
+- ESP32
+- BTS7960 motor drivers
+- DC metal gear motors
+- HC-SR04 ultrasonic sensors
+- MPU6050
+- MAX98357A audio amplifier
+
+**Software and Development**
+- Python
+- C++ / Arduino
+- ROS 2
+- OpenCV
+- YOLO-based computer vision
+- TensorRT
+- Linux / Ubuntu
+
+## Engineering Documentation
+
+Technical documentation, hardware configuration, architecture diagrams, development notes and test records will be maintained in the `docs/` directory.
+
+## Project Vision
+
+The long-term objective is to develop a modular, edge-AI-powered industrial safety platform capable of autonomous sector patrol, real-time hazard awareness and proactive safety assistance.
+
+The system is being developed incrementally, with emphasis on hardware reliability, perception accuracy, controlled mobility and practical industrial applicability.
+
+---
+
+**Autonomous Mobile Sentinel**  
+*Engineering Development Project — Work in Progress*
