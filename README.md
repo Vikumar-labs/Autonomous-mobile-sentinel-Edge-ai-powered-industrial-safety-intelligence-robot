@@ -15,7 +15,7 @@
 
 ▶️ [**Click to View Development Demos & Testing Videos**](YOUR_DEMO_VIDEOS_URL)
 
-🖼️ [**Click to View Physical Hardware Layout & Component Labelling**](YOUR_HARDWARE_LAYOUT_URL)
+🖼️ [**Click to View Physical Hardware Layout & Component Labelling**](https://github.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/blob/main/Prototype%20Images/Multi-View%20Hardware%20Layout%20and%20Component%20Identification.png)
 
 🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**](YOUR_HARDWARE_BUILD_URL)
 
