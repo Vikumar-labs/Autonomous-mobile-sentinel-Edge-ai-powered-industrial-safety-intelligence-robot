@@ -17,7 +17,7 @@
 
 🖼️ [**Click to View Physical Hardware Layout & Component Labelling**](https://github.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/blob/main/Prototype%20Images/Multi-View%20Hardware%20Layout%20and%20Component%20Identification.png)
 
-🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**](YOUR_HARDWARE_BUILD_URL)
+🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**](https://github.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/tree/main/Prototype%20Images)
 
 🎥 [**Click to View 40 FPS Real-Time Video Processing Demonstration – NVIDIA Jetson Orin Nano**](YOUR_40_FPS_VIDEO_URL)
 
