@@ -5,7 +5,7 @@
 **Project Status:** Under Active Development
 **Project Status:** Under Active Development
 
-**Development Approach:** Designed and developed from scratch, including chassis fabrication, hardware selection, electronics integration and system development. Not a commercially purchased or pre-assembled robot platform.
+**Development Approach:** Designed and developed the mobile robot platform from the ground up, covering chassis design and fabrication, component selection, electronics integration and system development. 
 
 ## Project Resources
 
