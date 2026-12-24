@@ -10,6 +10,8 @@ Project Resources
 
 ![ Click here to view Autonomous Mobile Sentinel – Physical Hardware Layout](docs/images/hardware-layout.png)
 
+🎥 Click to View 40 FPS Real-Time Video Processing Demonstration
+
 ## Problem Statement
 
 Industrial environments such as manufacturing plants, warehouses and heavy-equipment facilities involve continuous machinery operation, restricted work zones and dynamic human activity. These conditions create safety risks that require continuous monitoring and timely intervention.
