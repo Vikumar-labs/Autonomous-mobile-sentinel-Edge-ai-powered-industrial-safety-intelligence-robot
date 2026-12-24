@@ -4,15 +4,22 @@
 **Project Status:** Under Active Development
 
 **Development Approach:** Designed and developed the mobile robot platform from the ground up, covering chassis design and fabrication, component selection, electronics integration and system development. 
+# Autonomous Mobile Sentinel
+
+### AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform
+
+**Project Status:** Under Active Development
+
+**Development Approach:** Designed and developed the mobile robot platform from the ground up, covering chassis design and fabrication, component selection, electronics integration and system development.
 ## Project Resources
 
 ▶️ [**Click to View Development Demos & Testing Videos**](YOUR_DEMO_VIDEOS_URL)
 
-🖼️ [**Click to View Physical Hardware Layout & Component Labelling**](YOUR_HARDWARE_IMAGES_URL)
+🖼️ [**Click to View Physical Hardware Layout & Component Labelling**](YOUR_HARDWARE_LAYOUT_URL)
 
-🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**](YOUR_HARDWARE_STAGES_URL)
+🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**](YOUR_HARDWARE_BUILD_URL)
 
-🎥 [**Click to View 40 FPS Real-Time Video Processing Demonstration using NVIDIA jetson orin nano **](YOUR_40_FPS_VIDEO_URL)
+🎥 [**Click to View 40 FPS Real-Time Video Processing Demonstration – NVIDIA Jetson Orin Nano**](YOUR_40_FPS_VIDEO_URL)
 
 ## Problem Statement
 
