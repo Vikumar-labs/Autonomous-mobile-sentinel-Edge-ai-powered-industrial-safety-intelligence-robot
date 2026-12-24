@@ -4,11 +4,13 @@
 
 **Project Status:** Under Active Development
 
-Project Resources
+## Project Resources
 
-▶ [**Click here to view Development Demos & Testing**]()
+🖼️ [**Click to View Physical Hardware Layout & Component Labelling**](YOUR_HARDWARE_IMAGES_URL)
 
-![**Click here to view Autonomous Mobile Sentinel – Physical Hardware Layout**](docs/images/hardware-layout.png)
+🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**](YOUR_HARDWARE_STAGES_URL)
+
+▶️ [**Click to View Development Demos & Testing Videos**](YOUR_DEMO_VIDEOS_URL)
 
 🎥 [**Click to View 40 FPS Real-Time Video Processing Demonstration**](YOUR_40_FPS_VIDEO_URL)
 
