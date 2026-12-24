@@ -4,7 +4,6 @@
 **Project Status:** Under Active Development
 
 **Development Approach:** Designed and developed the mobile robot platform from the ground up, covering chassis design and fabrication, component selection, electronics integration and system development. 
-
 ## Project Resources
 
 ▶️ [**Click to View Development Demos & Testing Videos**](YOUR_DEMO_VIDEOS_URL)
