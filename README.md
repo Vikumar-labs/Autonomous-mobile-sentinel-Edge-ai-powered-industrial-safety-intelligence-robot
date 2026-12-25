@@ -13,11 +13,13 @@
 **Development Approach:** Designed and developed the mobile robot platform from the ground up, covering chassis design and fabrication, component selection, electronics integration and system development.
 ## Project Resources
 
-▶️ [**Click to View Development Demos & Testing Videos**](https://drive.google.com/drive/folders/1V4Dyj1qGIu1_eIQu8fZqex-B0gkFiKzp) 🏗️ [**Click to View System Architecture & Layered Robot Architecture**](https://github.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/tree/main/doc)                                           
+▶️ [**Click to View Development Demos & Testing Videos**](https://drive.google.com/drive/folders/1V4Dyj1qGIu1_eIQu8fZqex-B0gkFiKzp) 
 
-🖼️ [**Click to View Physical Hardware Layout & Component Labelling**](https://github.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/blob/main/Prototype%20Images/Multi-View%20Hardware%20Layout%20and%20Component%20Identification.png)
+🏗️ [**Click to View System Architecture & Layered Robot Architecture**](https://github.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/tree/main/doc)       
 
 🔧 [**Click to View Hardware Design, Fabrication & Assembly Process**](https://github.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/tree/main/Prototype%20Images)
+
+🖼️ [**Click to View Physical Hardware Layout & Component Labelling**](https://github.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/blob/main/Prototype%20Images/Multi-View%20Hardware%20Layout%20and%20Component%20Identification.png)
 
 🎥 [**Click to View 40 FPS Real-Time Video Processing Demonstration – NVIDIA Jetson Orin Nano**](YOUR_40_FPS_VIDEO_URL)
 
