@@ -1,9 +1,9 @@
 # Autonomous-mobile-sentinel    
 
-<p align="right">
+<p align="left">
   <img src="media/SKID%20STEER.gif"
        alt="Autonomous Mobile Sentinel – Skid Steering Demonstration"
-       width="400">
+       width="300">
 </p>
 
 AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform 
