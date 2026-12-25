@@ -1,4 +1,10 @@
-# Autonomous-mobile-sentinel
+# Autonomous-mobile-sentinel                                          ### Gyroscope-Based Closed-Loop Skid Steering
+
+<p align="center">
+  <img src="media/SKID%20STEER.gif"
+       alt="Autonomous Mobile Sentinel – Skid Steering Demonstration"
+       width="650">
+</p>
 
 ### AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform 
 **Project Status:** Under Active Development
