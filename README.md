@@ -1,4 +1,4 @@
-# Autonomous-mobile-sentinel                                          ### Gyroscope-Based Closed-Loop Skid Steering
+# Autonomous-mobile-sentinel                                         
 
 <p align="center">
   <img src="media/SKID%20STEER.gif"
