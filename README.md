@@ -5,7 +5,9 @@
        alt="Autonomous Mobile Sentinel – Skid Steering Demonstration"
        width="400">
 </p>
-### AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform 
+
+AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform 
+
 **Project Status:** Under Active Development
 
 **Development Approach:** Designed and developed the mobile robot platform from the ground up, covering chassis design and fabrication, component selection, electronics integration and system development. 
