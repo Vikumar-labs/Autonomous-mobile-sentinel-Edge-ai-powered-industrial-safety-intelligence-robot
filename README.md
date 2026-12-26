@@ -17,7 +17,6 @@ AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform
 
 **Project Status:** Under Active Development
 
-**Development Approach:** Designed and developed the mobile robot platform from the ground up, covering chassis design and fabrication, component selection, electronics integration and system development.
 ## Project Resources
 
 ▶️ [**Click to View Development Demos & Testing Videos**](https://drive.google.com/drive/folders/1V4Dyj1qGIu1_eIQu8fZqex-B0gkFiKzp) 
