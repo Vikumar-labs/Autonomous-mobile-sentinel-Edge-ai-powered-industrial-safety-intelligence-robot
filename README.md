@@ -2,7 +2,8 @@
 
 <p align="left">
   <img src="media/SKID%20STEER.gif"
-       alt="Autonomous Mobile Sentinel – Skid Steering Demonstration                                                                                                                         width="200">
+       alt="Autonomous Mobile Sentinel – Skid Steering Demonstration"
+       width="200">
 </p>
 
 AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform 
