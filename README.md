@@ -2,7 +2,7 @@
 
 <p align="left">
   <img src="media/SKID%20STEER.gif"
-       alt="Autonomous Mobile Sentinel – Skid Steering Demonstration"
+       alt="Autonomous Mobile Sentinel – Skid Steering Demonstration                                                                                                                       
        width="300">
 </p>
 
