@@ -1,22 +1,27 @@
 # Autonomous-mobile-sentinel    
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <img src="media/SKID%20STEER.gif"
-           alt="Autonomous Mobile Sentinel - Skid Steering Demonstration"
+           alt="Skid Steering Demonstration"
            width="70%">
-      <br>
-      <b>Skid Steering Demonstration</b>
+      <br><b>Skid Steering</b>
     </td>
-    <td align="center" width="200%">
+    <td align="center" width="33%">
       <img src="media/Midas%20small%20%2B%20yolo%20V8.png"
-           alt="YOLOv8 Object Detection and MiDaS Small Depth Estimation"
+           alt="YOLOv8 + MiDaS Small"
            width="70%">
-      <br>
-      <b>YOLOv8 + MiDaS Small | TensorRT FP16</b>
+      <br><b>YOLOv8 + MiDaS Small | TensorRT FP16</b>
     </td>
+ <td align="center" width="33%">
+  <img src="https://raw.githubusercontent.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/main/Prototype%20Images/Charging.jpg"
+       alt="Autonomous Mobile Sentinel Charging"
+       width="70%">
+  <br><b>Robot Charging Setup</b>
+</td>
   </tr>
 </table>
+
 
 AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform 
 
