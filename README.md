@@ -1,10 +1,22 @@
 # Autonomous-mobile-sentinel    
-
-<p align="left">
-  <img src="media/SKID%20STEER.gif"
-       alt="Autonomous Mobile Sentinel – Skid Steering Demonstration"
-       width="300">
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="media/SKID%20STEER.gif"
+           alt="Autonomous Mobile Sentinel - Skid Steering Demonstration"
+           width="70%">
+      <br>
+      <b>Skid Steering Demonstration</b>
+    </td>
+    <td align="center" width="200%">
+      <img src="media/Midas%20small%20%2B%20yolo%20V8.png"
+           alt="YOLOv8 Object Detection and MiDaS Small Depth Estimation"
+           width="70%">
+      <br>
+      <b>YOLOv8 + MiDaS Small | TensorRT FP16</b>
+    </td>
+  </tr>
+</table>
 
 AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform 
 
