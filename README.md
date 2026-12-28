@@ -39,7 +39,7 @@ AI-Powered Autonomous Mobile Industrial Surveillance and Safety-Assist Platform
 
 🖼️ [**Click to View Physical Hardware Layout & Component Labelling**](https://github.com/Vikumar-labs/Autonomous-mobile-sentinel-Edge-ai-powered-industrial-safety-intelligence-robot/blob/main/doc/Multi-View%20Hardware%20Layout%20and%20Component%20Identification.png)
 
-🧠 [Click to View YOLOv8 + MiDaS Small – TensorRT FP16 Demo](YOUR_VIDEO_LINK)
+🧠 [**Click to View YOLOv8 + MiDaS Small – TensorRT FP16 Demo**](YOUR_VIDEO_LINK)
 
 ## Problem Statement
 
